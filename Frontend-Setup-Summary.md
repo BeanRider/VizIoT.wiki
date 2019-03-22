@@ -1,0 +1,33 @@
+## Setup
+`yarn`
+
+## Run Locally
+`yarn run dev-server`
+open `localhost:8080` in browser
+
+## Deploy to github pages
+`yarn build:production`
+`yarn deploy`
+
+Note: to change the github pages deploy config, change githubpages.js.
+
+## Frameworks
+* Built using react and redux
+* using d3 for visualizations
+
+## Notes on directory structure
+* actions & actionsRequest: redux actions to for dispatching
+	* actionsRequest: actions with API request side-effects
+* containers: top level components
+* components: all react non-container components
+	* BeanUILibrary: core UI components
+	* d3: visualization components
+	* device: device related components
+* data: data layer for data manipulation and structure definition
+* selectors: uses the data layer to select data from the redux store
+
+## Deprecated code:
+* most analytics related code are deprecated, not yet removed to keep for reference when the new version is built out.
+
+## App Interface
+* Press 'i' to toggle nav.
