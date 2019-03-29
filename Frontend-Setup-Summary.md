@@ -4,12 +4,12 @@
 3. Run `yarn`
 
 ## Run Locally
-`yarn run dev-server`
-open `localhost:8080` in browser
+1. `yarn run dev-server`
+2. open `localhost:8080` in browser
 
 ## Deploy to github pages
-`yarn build:production`
-`yarn deploy`
+1. `yarn build:production`
+2. `yarn deploy`
 
 Note: to change the github pages deploy config, change githubpages.js.
 
