@@ -1,5 +1,7 @@
 ## Setup
-`yarn`
+Get [yarn](https://yarnpkg.com/en/).
+Go to root directory of project.
+Run `yarn`
 
 ## Run Locally
 `yarn run dev-server`
